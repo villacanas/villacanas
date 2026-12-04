@@ -1,4 +1,4 @@
-I am Arturo, an AI Engineer with a focus on ontologies an AI agents.
+I'm Arturo, nowadays an AI Engineer with a focus on ontologies and AI agents.
 
 <!--
 **villacanas/villacanas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
