@@ -1,0 +1,31 @@
+---
+layout: default
+---
+<link rel="stylesheet" href="{{ '/assets/css/landing.css' | relative_url }}">
+
+<div class="personal-landing">
+  <section class="landing-intro" aria-labelledby="landing-title">
+    <h1 id="landing-title">
+      <span>I'm Arturo Villacañas,</span>
+    </h1>
+    <a class="landing-section-link" href="{{ '/about/' | relative_url }}">a Mixture of Experts (MoE),</a>
+    <a class="landing-section-link" href="{{ '/books' | relative_url }}">a passionate bibliophile,</a>
+    <a class="landing-section-link" href="{{ '/ontologies' | relative_url }}">an ontology engineer,</a>
+    <a class="landing-section-link" href="{{ '/movies' | relative_url }}">a film & games aficionado,</a>
+    <a class="landing-section-link" href="{{ '/chinese/' | relative_url }}">a Chinese learner</a>
+  </section>
+
+  <!--
+  <section class="landing-bio" aria-label="About my work">
+    <p>I'm an AI engineer with a background in semantic engineering and design, working with data, ontologies, and knowledge graphs.</p>
+    <p>I also work with LLMs across evaluations, MCP, agents, and post-training. Earlier in my career, I applied this work to computer security.</p>
+  </section>
+-->
+
+  {% if content != "" %}
+    <section class="landing-interests">
+      {{ content }}
+    </section>
+  {% endif %}
+</div>
+<script src="{{ '/assets/js/landing-background.js' | relative_url }}" defer></script>
